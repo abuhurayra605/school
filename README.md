@@ -1,6 +1,6 @@
 সম্পূর্ণ সুন্দর school website ও admin panel তৈরি করে GitHub-এ push করা হয়েছে:
 
-Repository: 
+Repository: https://abuhurayra605.github.io/school/
 
 Admin login:
 Username: admin
